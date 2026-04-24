@@ -1,0 +1,19 @@
+{
+  "name": "mise-wings-action",
+  "version": "0.1.0",
+  "description": "Drop-in cache for mise in GitHub Actions. Proxies tool downloads through a same-region Azure cache.",
+  "main": "dist/index.js",
+  "private": true,
+  "scripts": {
+    "build": "ncc build src/index.js --out dist --minify"
+  },
+  "dependencies": {
+    "@actions/core": "^1.10.1"
+  },
+  "devDependencies": {
+    "@vercel/ncc": "^0.38.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

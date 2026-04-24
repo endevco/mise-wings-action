@@ -1,0 +1,29 @@
+name: mise-wings
+description: mise-wings action
+author: endevco
+
+inputs:
+  install:
+    description: Whether to run `mise install` after configuration.
+    required: false
+    default: "true"
+  version:
+    description: mise version to install if not already present.
+    required: false
+    default: ""
+  api_host:
+    description: Control-plane base URL.
+    required: false
+    default: "https://api.mise-wings.en.dev"
+  apex_host:
+    description: Customer-facing apex domain.
+    required: false
+    default: ""
+
+outputs:
+  session_token:
+    description: Session JWT issued by /auth.
+
+runs:
+  using: node20
+  main: dist/index.js
